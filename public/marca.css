@@ -1,0 +1,43 @@
+/* Cabañas Ejemplo — estilos de marca compartidos (manual de marca v3) */
+:root{
+  --primario:#1F3B57; --primario-2:#2C5577; --acento:#C4622D; --acento-osc:#A24E20; --destaque:#3FA0A3; --suave:#6E9E8A; --azul:#3B6EA8;
+  --hueso:#F1F0EB; --papel:#F9F8F4; --blanco:#FFFFFF; --tinta:#1C1B19; --gris:#6B665C; --linea:#E3DCCB;
+  --libre:#DDEBF1; --libre-tx:#2C5577; --espera:#F6E7CF; --espera-tx:#7A5A10; --ocupado:#F3D9D9; --ocupado-tx:#8A1F26;
+  --display:'Fraunces',Georgia,serif;
+  --texto:'Nunito Sans',system-ui,sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--texto);font-size:17px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--display);color:var(--primario);line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--primario)}
+button,input,select,textarea{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:600;letter-spacing:.03em;cursor:pointer;text-decoration:none;min-height:46px}
+.btn-acento{background:var(--acento);color:#fff}.btn-acento:hover{background:var(--acento-osc)}
+.btn-primario{background:var(--primario);color:#fff}
+.btn-wa{background:#1F8F4E;color:#fff}
+.btn-linea{background:transparent;border:1.5px solid var(--linea);color:var(--tinta)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--destaque);outline-offset:2px}
+.campo{display:grid;gap:6px}
+.campo label{font-size:14px;color:var(--gris);font-weight:600;letter-spacing:.02em}
+.campo input,.campo select,.campo textarea{border:1.5px solid var(--linea);border-radius:10px;padding:11px 13px;background:var(--blanco);min-height:46px;width:100%}
+.campo textarea{min-height:90px;resize:vertical}
+.eyebrow{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--acento);font-weight:700}
+.error{background:var(--ocupado);color:var(--ocupado-tx);border-radius:10px;padding:10px 14px;font-size:15px}
+.ok{background:var(--libre);color:var(--libre-tx);border-radius:10px;padding:10px 14px;font-size:15px}
+.nota{font-size:14px;color:var(--gris)}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 11px;font-size:13px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.e-pendiente{background:var(--espera);color:var(--espera-tx)}
+.e-confirmada{background:var(--primario);color:#fff}
+.e-checkin{background:#DDE6F4;color:#22406F}
+.e-estadia{background:var(--azul);color:#fff}
+.e-finalizada{background:#E7E3DA;color:#4A463E}
+.e-cancelada,.e-vencida{background:var(--ocupado);color:var(--ocupado-tx)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Demo pública */
+.franja-demo{position:relative;z-index:100;background:var(--primario);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:8px 14px}

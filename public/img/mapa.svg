@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#EAF0E4"/>
+<path d="M0 260 H1200 M0 520 H1200 M300 0 V800 M700 0 V800 M1000 0 V800" stroke="#FFFFFF" stroke-width="36"/>
+<path d="M0 650 Q400 560 1200 700" stroke="#9CC9DE" stroke-width="50" fill="none"/>
+<rect x="760" y="300" width="200" height="180" rx="16" fill="#CFE3C2"/><text x="860" y="400" text-anchor="middle" font-family="Arial" font-size="24" fill="#55705A">Plaza</text>
+<g transform="translate(470 330)"><path d="M0 -70 C-40 -70 -55 -35 -55 -15 C-55 25 0 70 0 70 C0 70 55 25 55 -15 C55 -35 40 -70 0 -70Z" fill="#C4622D"/><circle r="20" cy="-18" fill="#FFFFFF"/></g>
+<text x="470" y="440" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#1F3B57">Cabañas Ejemplo</text>
+<text x="600" y="770" text-anchor="middle" font-family="Arial" font-size="22" fill="#6B665C">Mapa ilustrado de ejemplo</text></svg>

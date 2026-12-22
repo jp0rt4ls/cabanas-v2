@@ -1,0 +1,3096 @@
+{
+ "cabanas": [
+  {
+   "id": "c1",
+   "numero": 1,
+   "nombre": "Cabaña del Sauce",
+   "capacidad": 6,
+   "extra": 0,
+   "precio": 120000,
+   "camas": "1 cama matrimonial y 4 camas individuales",
+   "wifiRed": "Cabana1-Ejemplo",
+   "wifiClave": "clave-de-ejemplo"
+  },
+  {
+   "id": "c2",
+   "numero": 2,
+   "nombre": "Cabaña del Ceibo",
+   "capacidad": 4,
+   "extra": 1,
+   "precio": 100000,
+   "camas": "1 cama matrimonial, 2 camas individuales y sillón cama",
+   "wifiRed": "Cabana2-Ejemplo",
+   "wifiClave": "clave-de-ejemplo"
+  },
+  {
+   "id": "c3",
+   "numero": 3,
+   "nombre": "Cabaña del Aromo",
+   "capacidad": 6,
+   "extra": 0,
+   "precio": 120000,
+   "camas": "1 cama matrimonial y 4 camas individuales",
+   "wifiRed": "Cabana3-Ejemplo",
+   "wifiClave": "clave-de-ejemplo"
+  }
+ ],
+ "usuarios": [],
+ "huespedes": [
+  {
+   "id": "b790098aa43b",
+   "nombre": "Andrés Torres",
+   "telefono": "1162305365",
+   "email": "andres64@ejemplo.com",
+   "notas": "",
+   "creado": "@-47T10:00"
+  },
+  {
+   "id": "668631087881",
+   "nombre": "Valeria Martínez",
+   "telefono": "1183070608",
+   "email": "valeria73@ejemplo.com",
+   "notas": "",
+   "creado": "@-37T10:00"
+  },
+  {
+   "id": "e150eb7266a6",
+   "nombre": "Lucas Benítez",
+   "telefono": "1110337766",
+   "email": "lucas32@ejemplo.com",
+   "notas": "",
+   "creado": "@-31T10:00"
+  },
+  {
+   "id": "e9f04c661951",
+   "nombre": "Martín Martínez",
+   "telefono": "1140345465",
+   "email": "martin83@ejemplo.com",
+   "notas": "",
+   "creado": "@-50T10:00"
+  },
+  {
+   "id": "03b2252a5c76",
+   "nombre": "Sofía Fernández",
+   "telefono": "1126103378",
+   "email": "sofia33@ejemplo.com",
+   "notas": "",
+   "creado": "@-25T10:00"
+  },
+  {
+   "id": "ff3689afec68",
+   "nombre": "Florencia Romero",
+   "telefono": "1175322468",
+   "email": "florencia83@ejemplo.com",
+   "notas": "",
+   "creado": "@-29T10:00"
+  },
+  {
+   "id": "7923f0f6e2dd",
+   "nombre": "Florencia Romero",
+   "telefono": "1124953363",
+   "email": "florencia78@ejemplo.com",
+   "notas": "",
+   "creado": "@-25T10:00"
+  },
+  {
+   "id": "eba8342719fe",
+   "nombre": "Julieta Sosa",
+   "telefono": "1122801391",
+   "email": "julieta20@ejemplo.com",
+   "notas": "",
+   "creado": "@-28T10:00"
+  },
+  {
+   "id": "d79e0435179b",
+   "nombre": "Lucas Gómez",
+   "telefono": "1135458537",
+   "email": "lucas42@ejemplo.com",
+   "notas": "",
+   "creado": "@-46T10:00"
+  },
+  {
+   "id": "c6ac40e4e58f",
+   "nombre": "Valeria Torres",
+   "telefono": "1156835469",
+   "email": "valeria72@ejemplo.com",
+   "notas": "",
+   "creado": "@-54T10:00"
+  },
+  {
+   "id": "c7506a85a7f1",
+   "nombre": "Diego Acosta",
+   "telefono": "1144874955",
+   "email": "diego26@ejemplo.com",
+   "notas": "",
+   "creado": "@-25T10:00"
+  },
+  {
+   "id": "0155bf450c3f",
+   "nombre": "Lucas Díaz",
+   "telefono": "1193454844",
+   "email": "lucas51@ejemplo.com",
+   "notas": "",
+   "creado": "@-31T10:00"
+  },
+  {
+   "id": "f121e0710401",
+   "nombre": "Paula Ruiz",
+   "telefono": "1136361534",
+   "email": "paula77@ejemplo.com",
+   "notas": "",
+   "creado": "@-38T10:00"
+  },
+  {
+   "id": "1f2dd1c4c862",
+   "nombre": "Sofía Benítez",
+   "telefono": "1165097709",
+   "email": "sofia55@ejemplo.com",
+   "notas": "",
+   "creado": "@-26T10:00"
+  },
+  {
+   "id": "293fbcfc5e43",
+   "nombre": "Lucas Fernández",
+   "telefono": "1151588084",
+   "email": "lucas37@ejemplo.com",
+   "notas": "",
+   "creado": "@-47T10:00"
+  },
+  {
+   "id": "f45efcb2646a",
+   "nombre": "Carla Ruiz",
+   "telefono": "1190948500",
+   "email": "carla97@ejemplo.com",
+   "notas": "",
+   "creado": "@-40T10:00"
+  },
+  {
+   "id": "7f74b301ee75",
+   "nombre": "Gustavo López",
+   "telefono": "1121530638",
+   "email": "gustavo23@ejemplo.com",
+   "notas": "",
+   "creado": "@-27T10:00"
+  },
+  {
+   "id": "990967516fe1",
+   "nombre": "Sofía Benítez",
+   "telefono": "1128677191",
+   "email": "sofia47@ejemplo.com",
+   "notas": "",
+   "creado": "@-60T10:00"
+  },
+  {
+   "id": "b693acc22f6e",
+   "nombre": "Julieta Díaz",
+   "telefono": "1152771309",
+   "email": "julieta27@ejemplo.com",
+   "notas": "",
+   "creado": "@-29T10:00"
+  },
+  {
+   "id": "b77cce689528",
+   "nombre": "Romina Benítez",
+   "telefono": "1188289237",
+   "email": "romina63@ejemplo.com",
+   "notas": "",
+   "creado": "@-26T10:00"
+  },
+  {
+   "id": "08792f6d33e2",
+   "nombre": "Romina Pérez",
+   "telefono": "1151681361",
+   "email": "romina64@ejemplo.com",
+   "notas": "",
+   "creado": "@-35T10:00"
+  },
+  {
+   "id": "8da5461e0757",
+   "nombre": "Valeria Ruiz",
+   "telefono": "1151213042",
+   "email": "valeria22@ejemplo.com",
+   "notas": "",
+   "creado": "@-23T10:00"
+  },
+  {
+   "id": "eef4031851a7",
+   "nombre": "Andrés Ruiz",
+   "telefono": "1157016392",
+   "email": "andres16@ejemplo.com",
+   "notas": "",
+   "creado": "@-34T10:00"
+  },
+  {
+   "id": "37b18862a098",
+   "nombre": "Nicolás Acosta",
+   "telefono": "1123343902",
+   "email": "nicolas78@ejemplo.com",
+   "notas": "",
+   "creado": "@-20T10:00"
+  },
+  {
+   "id": "ca0159a1fc4d",
+   "nombre": "Florencia Díaz",
+   "telefono": "1144801452",
+   "email": "florencia52@ejemplo.com",
+   "notas": "",
+   "creado": "@-22T10:00"
+  },
+  {
+   "id": "83c8f8563783",
+   "nombre": "Matías Romero",
+   "telefono": "1192913262",
+   "email": "matias22@ejemplo.com",
+   "notas": "",
+   "creado": "@-43T10:00"
+  },
+  {
+   "id": "c3ab4d438264",
+   "nombre": "Gustavo Díaz",
+   "telefono": "1110472341",
+   "email": "gustavo63@ejemplo.com",
+   "notas": "",
+   "creado": "@-22T10:00"
+  },
+  {
+   "id": "1075ea82d99a",
+   "nombre": "Andrés Torres",
+   "telefono": "1163777568",
+   "email": "andres92@ejemplo.com",
+   "notas": "",
+   "creado": "@-38T10:00"
+  },
+  {
+   "id": "2db209580448",
+   "nombre": "Lucas Torres",
+   "telefono": "1159097883",
+   "email": "lucas39@ejemplo.com",
+   "notas": "",
+   "creado": "@-45T10:00"
+  },
+  {
+   "id": "5b59ee9f5594",
+   "nombre": "Paula Acosta",
+   "telefono": "1159358487",
+   "email": "paula67@ejemplo.com",
+   "notas": "",
+   "creado": "@-53T10:00"
+  },
+  {
+   "id": "87a134f2ccdf",
+   "nombre": "Martín Romero",
+   "telefono": "1124850470",
+   "email": "martin31@ejemplo.com",
+   "notas": "",
+   "creado": "@-55T10:00"
+  },
+  {
+   "id": "056e8e2bc35f",
+   "nombre": "Nicolás Fernández",
+   "telefono": "1119752929",
+   "email": "nicolas46@ejemplo.com",
+   "notas": "",
+   "creado": "@-58T10:00"
+  },
+  {
+   "id": "ed83e01c4bea",
+   "nombre": "Laura Romero",
+   "telefono": "1131145416",
+   "email": "laura68@ejemplo.com",
+   "notas": "",
+   "creado": "@-60T10:00"
+  },
+  {
+   "id": "8bb1790a2d37",
+   "nombre": "Laura López",
+   "telefono": "1145904491",
+   "email": "laura28@ejemplo.com",
+   "notas": "",
+   "creado": "@-22T10:00"
+  },
+  {
+   "id": "5796bb5fc028",
+   "nombre": "Carla Díaz",
+   "telefono": "1169422592",
+   "email": "carla26@ejemplo.com",
+   "notas": "",
+   "creado": "@-34T10:00"
+  },
+  {
+   "id": "cc0e9c11e537",
+   "nombre": "Julieta Pérez",
+   "telefono": "1172625474",
+   "email": "julieta47@ejemplo.com",
+   "notas": "",
+   "creado": "@-30T10:00"
+  },
+  {
+   "id": "d1c7eed1c69c",
+   "nombre": "Paula López",
+   "telefono": "1162112172",
+   "email": "paula30@ejemplo.com",
+   "notas": "",
+   "creado": "@-56T10:00"
+  },
+  {
+   "id": "079d6f70a2c4",
+   "nombre": "Florencia Benítez",
+   "telefono": "1137412659",
+   "email": "florencia82@ejemplo.com",
+   "notas": "",
+   "creado": "@-58T10:00"
+  },
+  {
+   "id": "fa712bd72f7b",
+   "nombre": "Gustavo Sosa",
+   "telefono": "1115283827",
+   "email": "gustavo48@ejemplo.com",
+   "notas": "",
+   "creado": "@-24T10:00"
+  },
+  {
+   "id": "9d88d2086856",
+   "nombre": "Romina Romero",
+   "telefono": "1159228063",
+   "email": "romina46@ejemplo.com",
+   "notas": "",
+   "creado": "@-58T10:00"
+  },
+  {
+   "id": "37b0f9d1d526",
+   "nombre": "Pablo Torres",
+   "telefono": "1178972047",
+   "email": "pablo39@ejemplo.com",
+   "notas": "",
+   "creado": "@-37T10:00"
+  },
+  {
+   "id": "5e44a0981229",
+   "nombre": "Gustavo Acosta",
+   "telefono": "1145017700",
+   "email": "gustavo73@ejemplo.com",
+   "notas": "",
+   "creado": "@-26T10:00"
+  }
+ ],
+ "reservas": [
+  {
+   "id": "573900e0dc98",
+   "creada": "@-57T11:20",
+   "codigo": "CE-0001",
+   "token": "c0dec0dec0dec0dec0dec0de00000001",
+   "cabana": 1,
+   "llegada": "@-38",
+   "salida": "@-33",
+   "personas": 2,
+   "huesped": "b790098aa43b",
+   "estado": "finalizada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (5 noches × $ 120.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 2,
+    "patente": "AB819CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-39T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-57T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-56T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-39T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-38T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-33T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "42faa61a802e",
+   "creada": "@-41T11:20",
+   "codigo": "CE-0002",
+   "token": "c0dec0dec0dec0dec0dec0de00000002",
+   "cabana": 1,
+   "llegada": "@-32",
+   "salida": "@-28",
+   "personas": 6,
+   "huesped": "668631087881",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 480.000 (4 noches × $ 120.000)",
+   "importe": 480000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "17:00",
+    "personas": 6,
+    "patente": "AB555CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-33T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-41T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-40T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-33T20:10",
+     "texto": "El huésped completó el check-in online (llega 17:00)"
+    },
+    {
+     "fecha": "@-32T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-28T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "c7012e5434ac",
+   "creada": "@-33T11:20",
+   "codigo": "CE-0003",
+   "token": "c0dec0dec0dec0dec0dec0de00000003",
+   "cabana": 1,
+   "llegada": "@-25",
+   "salida": "@-19",
+   "personas": 2,
+   "huesped": "e150eb7266a6",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 720.000 (6 noches × $ 120.000)",
+   "importe": 720000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "17:00",
+    "personas": 2,
+    "patente": "AB670CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-26T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-33T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-32T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-26T20:10",
+     "texto": "El huésped completó el check-in online (llega 17:00)"
+    },
+    {
+     "fecha": "@-25T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-19T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "1d6457176b1b",
+   "creada": "@-23T11:20",
+   "codigo": "CE-0004",
+   "token": "c0dec0dec0dec0dec0dec0de00000004",
+   "cabana": 1,
+   "llegada": "@-18",
+   "salida": "@-14",
+   "personas": 6,
+   "huesped": "e9f04c661951",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 480.000 (4 noches × $ 120.000)",
+   "importe": 480000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 6,
+    "patente": "AB797CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-19T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-23T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-22T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-19T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-18T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-14T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "73db1c14e08c",
+   "creada": "@-19T11:20",
+   "codigo": "CE-0005",
+   "token": "c0dec0dec0dec0dec0dec0de00000005",
+   "cabana": 1,
+   "llegada": "@-12",
+   "salida": "@-10",
+   "personas": 4,
+   "huesped": "03b2252a5c76",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 240.000 (2 noches × $ 120.000)",
+   "importe": 240000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 4,
+    "patente": "AB880CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-13T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-19T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-18T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-13T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-12T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-10T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "99d2ee7c8853",
+   "creada": "@-20T11:20",
+   "codigo": "CE-0006",
+   "token": "c0dec0dec0dec0dec0dec0de00000006",
+   "cabana": 1,
+   "llegada": "@-9",
+   "salida": "@-5",
+   "personas": 2,
+   "huesped": "ff3689afec68",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "¿Se puede llevar mascota?",
+   "sena": "",
+   "total": "$ 480.000 (4 noches × $ 120.000)",
+   "importe": 480000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "14:00",
+    "personas": 2,
+    "patente": "AB585CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-10T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-20T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-19T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-10T20:10",
+     "texto": "El huésped completó el check-in online (llega 14:00)"
+    },
+    {
+     "fecha": "@-9T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-5T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "9d0eff2609d7",
+   "creada": "@-9T11:20",
+   "codigo": "CE-0007",
+   "token": "c0dec0dec0dec0dec0dec0de00000007",
+   "cabana": 1,
+   "llegada": "@-3",
+   "salida": "@+3",
+   "personas": 2,
+   "huesped": "7923f0f6e2dd",
+   "estado": "estadia",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 720.000 (6 noches × $ 120.000)",
+   "importe": 720000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "19:00",
+    "personas": 2,
+    "patente": "AB797CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-4T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-9T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-8T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-4T20:10",
+     "texto": "El huésped completó el check-in online (llega 19:00)"
+    },
+    {
+     "fecha": "@-3T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "dc20cf096516",
+   "creada": "@-16T11:20",
+   "codigo": "CE-0008",
+   "token": "cafecafecafecafecafecafecafecafe",
+   "cabana": 1,
+   "llegada": "@+5",
+   "salida": "@+9",
+   "personas": 3,
+   "huesped": "eba8342719fe",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 480.000 (4 noches × $ 120.000)",
+   "importe": 480000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-16T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-15T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "a6e5a1229739",
+   "creada": "@-2T11:20",
+   "codigo": "CE-0009",
+   "token": "c0dec0dec0dec0dec0dec0de00000009",
+   "cabana": 1,
+   "llegada": "@+11",
+   "salida": "@+16",
+   "personas": 5,
+   "huesped": "d79e0435179b",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "¿Se puede llevar mascota?",
+   "sena": "",
+   "total": "$ 600.000 (5 noches × $ 120.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-2T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-1T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "9a16764cac5e",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0010",
+   "token": "c0dec0dec0dec0dec0dec0de00000010",
+   "cabana": 1,
+   "llegada": "@+18",
+   "salida": "@+23",
+   "personas": 5,
+   "huesped": "c6ac40e4e58f",
+   "estado": "confirmada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (5 noches × $ 120.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "fb7342f2c050",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0011",
+   "token": "c0dec0dec0dec0dec0dec0de00000011",
+   "cabana": 1,
+   "llegada": "@+24",
+   "salida": "@+29",
+   "personas": 6,
+   "huesped": "c7506a85a7f1",
+   "estado": "confirmada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (5 noches × $ 120.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "2dafef3e760b",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0012",
+   "token": "c0dec0dec0dec0dec0dec0de00000012",
+   "cabana": 1,
+   "llegada": "@+30",
+   "salida": "@+36",
+   "personas": 4,
+   "huesped": "0155bf450c3f",
+   "estado": "pendiente",
+   "origen": "web",
+   "vence": "@+1T11:20",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 720.000 (6 noches × $ 120.000)",
+   "importe": 720000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    }
+   ]
+  },
+  {
+   "id": "6fbe295a56ab",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0013",
+   "token": "c0dec0dec0dec0dec0dec0de00000013",
+   "cabana": 1,
+   "llegada": "@+39",
+   "salida": "@+43",
+   "personas": 4,
+   "huesped": "f121e0710401",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 480.000 (4 noches × $ 120.000)",
+   "importe": 480000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "99fddf803699",
+   "creada": "@-64T11:20",
+   "codigo": "CE-0014",
+   "token": "c0dec0dec0dec0dec0dec0de00000014",
+   "cabana": 2,
+   "llegada": "@-39",
+   "salida": "@-35",
+   "personas": 2,
+   "huesped": "1f2dd1c4c862",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "¿Se puede llevar mascota?",
+   "sena": "",
+   "total": "$ 400.000 (4 noches × $ 100.000)",
+   "importe": 400000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "17:00",
+    "personas": 2,
+    "patente": "AB135CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-40T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-64T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-63T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-40T20:10",
+     "texto": "El huésped completó el check-in online (llega 17:00)"
+    },
+    {
+     "fecha": "@-39T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-35T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "c6e945452d46",
+   "creada": "@-43T11:20",
+   "codigo": "CE-0015",
+   "token": "c0dec0dec0dec0dec0dec0de00000015",
+   "cabana": 2,
+   "llegada": "@-31",
+   "salida": "@-27",
+   "personas": 3,
+   "huesped": "293fbcfc5e43",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "¿Se puede llevar mascota?",
+   "sena": "",
+   "total": "$ 400.000 (4 noches × $ 100.000)",
+   "importe": 400000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "19:00",
+    "personas": 3,
+    "patente": "AB626CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-32T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-43T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-42T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-32T20:10",
+     "texto": "El huésped completó el check-in online (llega 19:00)"
+    },
+    {
+     "fecha": "@-31T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-27T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "276976601cc8",
+   "creada": "@-44T11:20",
+   "codigo": "CE-0016",
+   "token": "c0dec0dec0dec0dec0dec0de00000016",
+   "cabana": 2,
+   "llegada": "@-23",
+   "salida": "@-17",
+   "personas": 3,
+   "huesped": "f45efcb2646a",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (6 noches × $ 100.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 3,
+    "patente": "AB658CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-24T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-44T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-43T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-24T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-23T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-17T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "993feefd7dc4",
+   "creada": "@-25T11:20",
+   "codigo": "CE-0017",
+   "token": "c0dec0dec0dec0dec0dec0de00000017",
+   "cabana": 2,
+   "llegada": "@-13",
+   "salida": "@-10",
+   "personas": 2,
+   "huesped": "7f74b301ee75",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "¿Se puede llevar mascota?",
+   "sena": "",
+   "total": "$ 300.000 (3 noches × $ 100.000)",
+   "importe": 300000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 2,
+    "patente": "AB385CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-14T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-25T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-24T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-14T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-13T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-10T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "0295850cc2e5",
+   "creada": "@-23T11:20",
+   "codigo": "CE-0018",
+   "token": "c0dec0dec0dec0dec0dec0de00000018",
+   "cabana": 2,
+   "llegada": "@-6",
+   "salida": "@-3",
+   "personas": 3,
+   "huesped": "990967516fe1",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 300.000 (3 noches × $ 100.000)",
+   "importe": 300000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 3,
+    "patente": "AB601CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-7T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-23T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-22T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-7T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-6T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-3T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "961fa5be291f",
+   "creada": "@-16T11:20",
+   "codigo": "CE-0019",
+   "token": "c0dec0dec0dec0dec0dec0de00000019",
+   "cabana": 2,
+   "llegada": "@+1",
+   "salida": "@+3",
+   "personas": 3,
+   "huesped": "b693acc22f6e",
+   "estado": "checkin",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 200.000 (2 noches × $ 100.000)",
+   "importe": 200000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "19:00",
+    "personas": 3,
+    "patente": "AB462CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@+0T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-16T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-15T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@+0T20:10",
+     "texto": "El huésped completó el check-in online (llega 19:00)"
+    }
+   ]
+  },
+  {
+   "id": "c44dccec4430",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0020",
+   "token": "c0dec0dec0dec0dec0dec0de00000020",
+   "cabana": 2,
+   "llegada": "@+6",
+   "salida": "@+12",
+   "personas": 2,
+   "huesped": "b77cce689528",
+   "estado": "confirmada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (6 noches × $ 100.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "22c24f09bd8d",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0021",
+   "token": "c0dec0dec0dec0dec0dec0de00000021",
+   "cabana": 2,
+   "llegada": "@+14",
+   "salida": "@+16",
+   "personas": 3,
+   "huesped": "08792f6d33e2",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 200.000 (2 noches × $ 100.000)",
+   "importe": 200000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "2d783ccce483",
+   "creada": "@-5T11:20",
+   "codigo": "CE-0022",
+   "token": "c0dec0dec0dec0dec0dec0de00000022",
+   "cabana": 2,
+   "llegada": "@+19",
+   "salida": "@+22",
+   "personas": 3,
+   "huesped": "8da5461e0757",
+   "estado": "confirmada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 300.000 (3 noches × $ 100.000)",
+   "importe": 300000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-5T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-4T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "5ef95d0dfa4d",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0023",
+   "token": "c0dec0dec0dec0dec0dec0de00000023",
+   "cabana": 2,
+   "llegada": "@+24",
+   "salida": "@+28",
+   "personas": 2,
+   "huesped": "eef4031851a7",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 400.000 (4 noches × $ 100.000)",
+   "importe": 400000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "71c05dd4a50b",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0024",
+   "token": "c0dec0dec0dec0dec0dec0de00000024",
+   "cabana": 2,
+   "llegada": "@+30",
+   "salida": "@+36",
+   "personas": 4,
+   "huesped": "37b18862a098",
+   "estado": "pendiente",
+   "origen": "web",
+   "vence": "@+1T11:20",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (6 noches × $ 100.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    }
+   ]
+  },
+  {
+   "id": "7f6d8e8378e9",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0025",
+   "token": "c0dec0dec0dec0dec0dec0de00000025",
+   "cabana": 2,
+   "llegada": "@+38",
+   "salida": "@+41",
+   "personas": 4,
+   "huesped": "ca0159a1fc4d",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 300.000 (3 noches × $ 100.000)",
+   "importe": 300000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "ece486a9616c",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0026",
+   "token": "c0dec0dec0dec0dec0dec0de00000026",
+   "cabana": 2,
+   "llegada": "@+43",
+   "salida": "@+46",
+   "personas": 4,
+   "huesped": "83c8f8563783",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 300.000 (3 noches × $ 100.000)",
+   "importe": 300000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "1a5e95332459",
+   "creada": "@-45T11:20",
+   "codigo": "CE-0027",
+   "token": "c0dec0dec0dec0dec0dec0de00000027",
+   "cabana": 3,
+   "llegada": "@-39",
+   "salida": "@-37",
+   "personas": 3,
+   "huesped": "c3ab4d438264",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 240.000 (2 noches × $ 120.000)",
+   "importe": 240000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "19:00",
+    "personas": 3,
+    "patente": "AB541CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-40T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-45T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-44T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-40T20:10",
+     "texto": "El huésped completó el check-in online (llega 19:00)"
+    },
+    {
+     "fecha": "@-39T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-37T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "a238f7b64d36",
+   "creada": "@-53T11:20",
+   "codigo": "CE-0028",
+   "token": "c0dec0dec0dec0dec0dec0de00000028",
+   "cabana": 3,
+   "llegada": "@-33",
+   "salida": "@-30",
+   "personas": 2,
+   "huesped": "1075ea82d99a",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "¿Se puede llevar mascota?",
+   "sena": "",
+   "total": "$ 360.000 (3 noches × $ 120.000)",
+   "importe": 360000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "14:00",
+    "personas": 2,
+    "patente": "AB429CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-34T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-53T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-52T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-34T20:10",
+     "texto": "El huésped completó el check-in online (llega 14:00)"
+    },
+    {
+     "fecha": "@-33T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-30T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "70e26662de0c",
+   "creada": "@-50T11:20",
+   "codigo": "CE-0029",
+   "token": "c0dec0dec0dec0dec0dec0de00000029",
+   "cabana": 3,
+   "llegada": "@-28",
+   "salida": "@-23",
+   "personas": 6,
+   "huesped": "2db209580448",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (5 noches × $ 120.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "14:00",
+    "personas": 6,
+    "patente": "AB320CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-29T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-50T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-49T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-29T20:10",
+     "texto": "El huésped completó el check-in online (llega 14:00)"
+    },
+    {
+     "fecha": "@-28T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-23T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "103068b644f6",
+   "creada": "@-32T11:20",
+   "codigo": "CE-0030",
+   "token": "c0dec0dec0dec0dec0dec0de00000030",
+   "cabana": 3,
+   "llegada": "@-19",
+   "salida": "@-16",
+   "personas": 4,
+   "huesped": "5b59ee9f5594",
+   "estado": "finalizada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 360.000 (3 noches × $ 120.000)",
+   "importe": 360000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 4,
+    "patente": "AB493CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-20T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-32T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-31T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-20T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-19T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-16T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "f75be049b352",
+   "creada": "@-34T11:20",
+   "codigo": "CE-0031",
+   "token": "c0dec0dec0dec0dec0dec0de00000031",
+   "cabana": 3,
+   "llegada": "@-13",
+   "salida": "@-10",
+   "personas": 6,
+   "huesped": "87a134f2ccdf",
+   "estado": "finalizada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 360.000 (3 noches × $ 120.000)",
+   "importe": 360000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "15:30",
+    "personas": 6,
+    "patente": "AB924CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-14T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-34T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-33T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-14T20:10",
+     "texto": "El huésped completó el check-in online (llega 15:30)"
+    },
+    {
+     "fecha": "@-13T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-10T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "ef9ca69d6f35",
+   "creada": "@-22T11:20",
+   "codigo": "CE-0032",
+   "token": "c0dec0dec0dec0dec0dec0de00000032",
+   "cabana": 3,
+   "llegada": "@-9",
+   "salida": "@-4",
+   "personas": 5,
+   "huesped": "056e8e2bc35f",
+   "estado": "finalizada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 600.000 (5 noches × $ 120.000)",
+   "importe": 600000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "14:00",
+    "personas": 5,
+    "patente": "AB267CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-10T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-22T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-21T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-10T20:10",
+     "texto": "El huésped completó el check-in online (llega 14:00)"
+    },
+    {
+     "fecha": "@-9T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@-4T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "3071370cdb00",
+   "creada": "@-23T11:20",
+   "codigo": "CE-0033",
+   "token": "c0dec0dec0dec0dec0dec0de00000033",
+   "cabana": 3,
+   "llegada": "@-3",
+   "salida": "@+0",
+   "personas": 4,
+   "huesped": "ed83e01c4bea",
+   "estado": "finalizada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 360.000 (3 noches × $ 120.000)",
+   "importe": 360000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "14:00",
+    "personas": 4,
+    "patente": "AB576CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@-4T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-23T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-22T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@-4T20:10",
+     "texto": "El huésped completó el check-in online (llega 14:00)"
+    },
+    {
+     "fecha": "@-3T16:00",
+     "texto": "Llegó el huésped (Dueño)"
+    },
+    {
+     "fecha": "@+0T10:30",
+     "texto": "El huésped se fue: estadía finalizada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "aef2e7fd3ef7",
+   "creada": "@-11T11:20",
+   "codigo": "CE-0034",
+   "token": "c0dec0dec0dec0dec0dec0de00000034",
+   "cabana": 3,
+   "llegada": "@+1",
+   "salida": "@+3",
+   "personas": 6,
+   "huesped": "8bb1790a2d37",
+   "estado": "checkin",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 240.000 (2 noches × $ 120.000)",
+   "importe": 240000,
+   "notas": "",
+   "checkin": {
+    "horaLlegada": "14:00",
+    "personas": 6,
+    "patente": "AB887CD",
+    "dni": [],
+    "comentario": "",
+    "fecha": "@+0T20:10",
+    "aceptoPrivacidad": true
+   },
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-11T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-10T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    },
+    {
+     "fecha": "@+0T20:10",
+     "texto": "El huésped completó el check-in online (llega 14:00)"
+    }
+   ]
+  },
+  {
+   "id": "d0d30b5253c4",
+   "creada": "@-15T11:20",
+   "codigo": "CE-0035",
+   "token": "c0dec0dec0dec0dec0dec0de00000035",
+   "cabana": 3,
+   "llegada": "@+7",
+   "salida": "@+11",
+   "personas": 2,
+   "huesped": "5796bb5fc028",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "¿Se puede llevar mascota?",
+   "sena": "",
+   "total": "$ 480.000 (4 noches × $ 120.000)",
+   "importe": 480000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-15T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-14T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "71257ec82d06",
+   "creada": "@-2T11:20",
+   "codigo": "CE-0036",
+   "token": "c0dec0dec0dec0dec0dec0de00000036",
+   "cabana": 3,
+   "llegada": "@+13",
+   "salida": "@+19",
+   "personas": 2,
+   "huesped": "cc0e9c11e537",
+   "estado": "confirmada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 720.000 (6 noches × $ 120.000)",
+   "importe": 720000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-2T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@-1T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "8922ac2dd9da",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0037",
+   "token": "c0dec0dec0dec0dec0dec0de00000037",
+   "cabana": 3,
+   "llegada": "@+23",
+   "salida": "@+29",
+   "personas": 6,
+   "huesped": "d1c7eed1c69c",
+   "estado": "pendiente",
+   "origen": "panel",
+   "vence": "@+1T11:20",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 720.000 (6 noches × $ 120.000)",
+   "importe": 720000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Cargada a mano por el dueño"
+    }
+   ]
+  },
+  {
+   "id": "fa5e65fcd06a",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0038",
+   "token": "c0dec0dec0dec0dec0dec0de00000038",
+   "cabana": 3,
+   "llegada": "@+32",
+   "salida": "@+36",
+   "personas": 5,
+   "huesped": "079d6f70a2c4",
+   "estado": "confirmada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 480.000 (4 noches × $ 120.000)",
+   "importe": 480000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@+0T18:05",
+     "texto": "Seña recibida: reserva confirmada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "9d8d5d5aefae",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0039",
+   "token": "c0dec0dec0dec0dec0dec0de00000039",
+   "cabana": 3,
+   "llegada": "@+40",
+   "salida": "@+46",
+   "personas": 5,
+   "huesped": "fa712bd72f7b",
+   "estado": "pendiente",
+   "origen": "web",
+   "vence": "@+1T11:20",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 720.000 (6 noches × $ 120.000)",
+   "importe": 720000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    }
+   ]
+  },
+  {
+   "id": "19c005ebd5b2",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0040",
+   "token": "c0dec0dec0dec0dec0dec0de00000040",
+   "cabana": 2,
+   "llegada": "@+5",
+   "salida": "@+7",
+   "personas": 2,
+   "huesped": "9d88d2086856",
+   "estado": "cancelada",
+   "origen": "web",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 200.000 (2 noches × $ 100.000)",
+   "importe": 200000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Solicitud enviada desde la web"
+    },
+    {
+     "fecha": "@+1T09:00",
+     "texto": "Reserva cancelada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "468bc98417dd",
+   "creada": "@-15T11:20",
+   "codigo": "CE-0041",
+   "token": "c0dec0dec0dec0dec0dec0de00000041",
+   "cabana": 3,
+   "llegada": "@+10",
+   "salida": "@+12",
+   "personas": 5,
+   "huesped": "37b0f9d1d526",
+   "estado": "cancelada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 240.000 (2 noches × $ 120.000)",
+   "importe": 240000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-15T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@-13T09:00",
+     "texto": "Reserva cancelada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "fa282cb2c9d5",
+   "creada": "@-1T11:20",
+   "codigo": "CE-0042",
+   "token": "c0dec0dec0dec0dec0dec0de00000042",
+   "cabana": 1,
+   "llegada": "@+20",
+   "salida": "@+22",
+   "personas": 3,
+   "huesped": "5e44a0981229",
+   "estado": "cancelada",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "$ 240.000 (2 noches × $ 120.000)",
+   "importe": 240000,
+   "notas": "",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-1T11:20",
+     "texto": "Cargada a mano por el dueño"
+    },
+    {
+     "fecha": "@+1T09:00",
+     "texto": "Reserva cancelada (Dueño)"
+    }
+   ]
+  },
+  {
+   "id": "7c2c3e9d3571",
+   "creada": "@-3T09:00",
+   "codigo": "CE-0043",
+   "token": "c0dec0dec0dec0dec0dec0de00000043",
+   "cabana": 2,
+   "llegada": "@+50",
+   "salida": "@+52",
+   "personas": 0,
+   "huesped": "",
+   "estado": "cerrado",
+   "origen": "panel",
+   "vence": "",
+   "mensaje": "",
+   "sena": "",
+   "total": "",
+   "importe": 0,
+   "notas": "Pintura de la galería",
+   "checkin": null,
+   "checkout": null,
+   "historial": [
+    {
+     "fecha": "@-3T09:00",
+     "texto": "Días cerrados por el complejo (Dueño)"
+    }
+   ]
+  }
+ ],
+ "movimientos": [
+  {
+   "id": "6b348d389ec0",
+   "creado": "@-56T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-56",
+   "monto": 180000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0001 · Andrés Torres",
+   "reserva": "573900e0dc98",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "ca6875e12145",
+   "creado": "@-38T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-38",
+   "monto": 420000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0001 · Andrés Torres",
+   "reserva": "573900e0dc98",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "706ddda9c366",
+   "creado": "@-40T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-40",
+   "monto": 144000,
+   "cabana": "1",
+   "medio": "Mercado Pago",
+   "concepto": "Seña CE-0002 · Valeria Martínez",
+   "reserva": "42faa61a802e",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "7fc89d24acef",
+   "creado": "@-32T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-32",
+   "monto": 336000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0002 · Valeria Martínez",
+   "reserva": "42faa61a802e",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "062bfdc7ac98",
+   "creado": "@-32T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-32",
+   "monto": 216000,
+   "cabana": "1",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0003 · Lucas Benítez",
+   "reserva": "c7012e5434ac",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "fa60bf05581b",
+   "creado": "@-25T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-25",
+   "monto": 504000,
+   "cabana": "1",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0003 · Lucas Benítez",
+   "reserva": "c7012e5434ac",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "02068e26e0d1",
+   "creado": "@-22T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-22",
+   "monto": 144000,
+   "cabana": "1",
+   "medio": "Mercado Pago",
+   "concepto": "Seña CE-0004 · Martín Martínez",
+   "reserva": "1d6457176b1b",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "176f9da94d96",
+   "creado": "@-18T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-18",
+   "monto": 336000,
+   "cabana": "1",
+   "medio": "Efectivo",
+   "concepto": "Saldo de estadía CE-0004 · Martín Martínez",
+   "reserva": "1d6457176b1b",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "20d449dafa92",
+   "creado": "@-18T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-18",
+   "monto": 72000,
+   "cabana": "1",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0005 · Sofía Fernández",
+   "reserva": "73db1c14e08c",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "312923ba14c0",
+   "creado": "@-12T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-12",
+   "monto": 168000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0005 · Sofía Fernández",
+   "reserva": "73db1c14e08c",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "3a16cec1d822",
+   "creado": "@-19T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-19",
+   "monto": 144000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0006 · Florencia Romero",
+   "reserva": "99d2ee7c8853",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "06c4288efc39",
+   "creado": "@-9T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-9",
+   "monto": 336000,
+   "cabana": "1",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0006 · Florencia Romero",
+   "reserva": "99d2ee7c8853",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "ba2deb385096",
+   "creado": "@-8T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-8",
+   "monto": 216000,
+   "cabana": "1",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0007 · Florencia Romero",
+   "reserva": "9d0eff2609d7",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "9f293ae983c0",
+   "creado": "@-3T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-3",
+   "monto": 504000,
+   "cabana": "1",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0007 · Florencia Romero",
+   "reserva": "9d0eff2609d7",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "69e1dfe92511",
+   "creado": "@-15T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-15",
+   "monto": 144000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0008 · Julieta Sosa",
+   "reserva": "dc20cf096516",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "2d5225c5628d",
+   "creado": "@-1T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-1",
+   "monto": 180000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0009 · Lucas Gómez",
+   "reserva": "a6e5a1229739",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "90a67cb6d9ad",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 180000,
+   "cabana": "1",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0010 · Valeria Torres",
+   "reserva": "9a16764cac5e",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "12ab308b96da",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 180000,
+   "cabana": "1",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0011 · Diego Acosta",
+   "reserva": "fb7342f2c050",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "ebb5cbd3193c",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 144000,
+   "cabana": "1",
+   "medio": "Mercado Pago",
+   "concepto": "Seña CE-0013 · Paula Ruiz",
+   "reserva": "6fbe295a56ab",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "76d7c0e3b399",
+   "creado": "@-63T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-63",
+   "monto": 120000,
+   "cabana": "2",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0014 · Sofía Benítez",
+   "reserva": "99fddf803699",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "f1b2b5a4c60d",
+   "creado": "@-39T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-39",
+   "monto": 280000,
+   "cabana": "2",
+   "medio": "Efectivo",
+   "concepto": "Saldo de estadía CE-0014 · Sofía Benítez",
+   "reserva": "99fddf803699",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "94bfd8a31b20",
+   "creado": "@-42T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-42",
+   "monto": 120000,
+   "cabana": "2",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0015 · Lucas Fernández",
+   "reserva": "c6e945452d46",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "ad7838ee3e0d",
+   "creado": "@-31T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-31",
+   "monto": 280000,
+   "cabana": "2",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0015 · Lucas Fernández",
+   "reserva": "c6e945452d46",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "73f6aa21d5d3",
+   "creado": "@-43T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-43",
+   "monto": 180000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0016 · Carla Ruiz",
+   "reserva": "276976601cc8",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "a864aaf977f1",
+   "creado": "@-23T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-23",
+   "monto": 420000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0016 · Carla Ruiz",
+   "reserva": "276976601cc8",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "a6835b8c68ba",
+   "creado": "@-24T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-24",
+   "monto": 90000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0017 · Gustavo López",
+   "reserva": "993feefd7dc4",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "685472c2cd1d",
+   "creado": "@-13T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-13",
+   "monto": 210000,
+   "cabana": "2",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0017 · Gustavo López",
+   "reserva": "993feefd7dc4",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "402b00fb1eb1",
+   "creado": "@-22T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-22",
+   "monto": 90000,
+   "cabana": "2",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0018 · Sofía Benítez",
+   "reserva": "0295850cc2e5",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "3ead6d54046e",
+   "creado": "@-6T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-6",
+   "monto": 210000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0018 · Sofía Benítez",
+   "reserva": "0295850cc2e5",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "ce94d7bc5318",
+   "creado": "@-15T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-15",
+   "monto": 60000,
+   "cabana": "2",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0019 · Julieta Díaz",
+   "reserva": "961fa5be291f",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "2a6abc913702",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 180000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0020 · Romina Benítez",
+   "reserva": "c44dccec4430",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "19fda0d47dbb",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 60000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0021 · Romina Pérez",
+   "reserva": "22c24f09bd8d",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "a9eee89b6ee3",
+   "creado": "@-4T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-4",
+   "monto": 90000,
+   "cabana": "2",
+   "medio": "Mercado Pago",
+   "concepto": "Seña CE-0022 · Valeria Ruiz",
+   "reserva": "2d783ccce483",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "d4387bd1adfd",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 120000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0023 · Andrés Ruiz",
+   "reserva": "5ef95d0dfa4d",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "d7b1f845de2f",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 90000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0025 · Florencia Díaz",
+   "reserva": "7f6d8e8378e9",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "2daca323ae68",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 90000,
+   "cabana": "2",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0026 · Matías Romero",
+   "reserva": "ece486a9616c",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "273ccf2472b8",
+   "creado": "@-44T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-44",
+   "monto": 72000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0027 · Gustavo Díaz",
+   "reserva": "1a5e95332459",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "bc85e9e98f39",
+   "creado": "@-39T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-39",
+   "monto": 168000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0027 · Gustavo Díaz",
+   "reserva": "1a5e95332459",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "67448809dbc6",
+   "creado": "@-52T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-52",
+   "monto": 108000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0028 · Andrés Torres",
+   "reserva": "a238f7b64d36",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "affe89916728",
+   "creado": "@-33T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-33",
+   "monto": 252000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0028 · Andrés Torres",
+   "reserva": "a238f7b64d36",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "ac1f7fce4eca",
+   "creado": "@-49T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-49",
+   "monto": 180000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0029 · Lucas Torres",
+   "reserva": "70e26662de0c",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "2fbd439d9dfa",
+   "creado": "@-28T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-28",
+   "monto": 420000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Saldo de estadía CE-0029 · Lucas Torres",
+   "reserva": "70e26662de0c",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "3e7c9daafcd5",
+   "creado": "@-31T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-31",
+   "monto": 108000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0030 · Paula Acosta",
+   "reserva": "103068b644f6",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "1de5f47dd9f9",
+   "creado": "@-19T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-19",
+   "monto": 252000,
+   "cabana": "3",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0030 · Paula Acosta",
+   "reserva": "103068b644f6",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "d6368e445c25",
+   "creado": "@-33T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-33",
+   "monto": 108000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0031 · Martín Romero",
+   "reserva": "f75be049b352",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "4fd4d95183ce",
+   "creado": "@-13T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-13",
+   "monto": 252000,
+   "cabana": "3",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0031 · Martín Romero",
+   "reserva": "f75be049b352",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "4d0b4171dc4a",
+   "creado": "@-21T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-21",
+   "monto": 180000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0032 · Nicolás Fernández",
+   "reserva": "ef9ca69d6f35",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "75bbe3c8d1e5",
+   "creado": "@-9T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-9",
+   "monto": 420000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Saldo de estadía CE-0032 · Nicolás Fernández",
+   "reserva": "ef9ca69d6f35",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "a79d10e54f9e",
+   "creado": "@-22T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-22",
+   "monto": 108000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0033 · Laura Romero",
+   "reserva": "3071370cdb00",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "96d17aa099f3",
+   "creado": "@-3T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Saldo de estadía",
+   "fecha": "@-3",
+   "monto": 252000,
+   "cabana": "3",
+   "medio": "Mercado Pago",
+   "concepto": "Saldo de estadía CE-0033 · Laura Romero",
+   "reserva": "3071370cdb00",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "17eb92a77b0c",
+   "creado": "@-10T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-10",
+   "monto": 72000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0034 · Laura López",
+   "reserva": "aef2e7fd3ef7",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "b57404d0cd13",
+   "creado": "@-14T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-14",
+   "monto": 144000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0035 · Carla Díaz",
+   "reserva": "d0d30b5253c4",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "0f411286211b",
+   "creado": "@-1T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@-1",
+   "monto": 216000,
+   "cabana": "3",
+   "medio": "Transferencia",
+   "concepto": "Seña CE-0036 · Julieta Pérez",
+   "reserva": "71257ec82d06",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "6123a212061a",
+   "creado": "@+0T12:00",
+   "tipo": "Ingreso",
+   "rubro": "Seña",
+   "fecha": "@+0",
+   "monto": 144000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Seña CE-0038 · Florencia Benítez",
+   "reserva": "fa5e65fcd06a",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "01ad32322d74",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Luz",
+   "fecha": "@-32",
+   "monto": 82600,
+   "cabana": "General",
+   "medio": "Transferencia",
+   "concepto": "Luz",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "33c01c808fe7",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Luz",
+   "fecha": "@-3",
+   "monto": 80700,
+   "cabana": "General",
+   "medio": "Transferencia",
+   "concepto": "Luz",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "e842ca1b09cd",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Gas",
+   "fecha": "@-32",
+   "monto": 45600,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Gas",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "8d7faf01bb23",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Gas",
+   "fecha": "@-5",
+   "monto": 40400,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Gas",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "8a84f4ccb222",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Agua",
+   "fecha": "@-32",
+   "monto": 17700,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Agua",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "8cd584d607e1",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Agua",
+   "fecha": "@-2",
+   "monto": 17400,
+   "cabana": "General",
+   "medio": "Transferencia",
+   "concepto": "Agua",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "6c95e40ca664",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Internet y TV",
+   "fecha": "@-35",
+   "monto": 37100,
+   "cabana": "General",
+   "medio": "Transferencia",
+   "concepto": "Internet y TV",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "7dcafabdc2a0",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Internet y TV",
+   "fecha": "@-2",
+   "monto": 38100,
+   "cabana": "General",
+   "medio": "Transferencia",
+   "concepto": "Internet y TV",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "ac519e49c28c",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Limpieza y lavandería",
+   "fecha": "@-34",
+   "monto": 115100,
+   "cabana": "General",
+   "medio": "Transferencia",
+   "concepto": "Limpieza y lavandería",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "7f4cbd38f543",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Limpieza y lavandería",
+   "fecha": "@-3",
+   "monto": 129800,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Limpieza y lavandería",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "394edcb62808",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Pileta",
+   "fecha": "@-33",
+   "monto": 67700,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Pileta",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "bdf1951f5dba",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Pileta",
+   "fecha": "@-3",
+   "monto": 61100,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Pileta",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "6cd617185b6e",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Jardín",
+   "fecha": "@-32",
+   "monto": 38500,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Jardín",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "0095f1172d86",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Jardín",
+   "fecha": "@-4",
+   "monto": 41900,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Jardín",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "e97a330e4412",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Insumos",
+   "fecha": "@-35",
+   "monto": 56300,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Insumos",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "21b582b6b061",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Insumos",
+   "fecha": "@-3",
+   "monto": 55700,
+   "cabana": "General",
+   "medio": "Transferencia",
+   "concepto": "Insumos",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "2fe2c82eda87",
+   "creado": "@-35T10:00",
+   "tipo": "Gasto",
+   "rubro": "Publicidad",
+   "fecha": "@-34",
+   "monto": 27400,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Publicidad",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "36cd877c03fd",
+   "creado": "@-5T10:00",
+   "tipo": "Gasto",
+   "rubro": "Publicidad",
+   "fecha": "@-5",
+   "monto": 29500,
+   "cabana": "General",
+   "medio": "Efectivo",
+   "concepto": "Publicidad",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  },
+  {
+   "id": "f5a46f2e7e34",
+   "creado": "@-12T10:00",
+   "tipo": "Gasto",
+   "rubro": "Mantenimiento y arreglos",
+   "fecha": "@-12",
+   "monto": 78000,
+   "cabana": "3",
+   "medio": "Efectivo",
+   "concepto": "Arreglo del aire acondicionado",
+   "notas": "",
+   "cargadoPor": "Dueño"
+  }
+ ]
+}

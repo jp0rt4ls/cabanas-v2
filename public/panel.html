@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panel · Cabañas Ejemplo</title>
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Nunito+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="marca.css">
+<style>
+body{background:var(--hueso)}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px}
+.login form{background:var(--blanco);border-radius:18px;padding:30px;display:grid;gap:16px;width:min(380px,100%);border:1px solid var(--linea)}
+.login img{width:130px;margin:0 auto}
+.login h1{text-align:center;font-size:24px}
+.barra{background:var(--primario);color:#fff;position:sticky;top:0;z-index:5}
+.barra .in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.barra img{width:44px;height:44px}
+.barra .marca{font-family:var(--display);font-size:18px;letter-spacing:.04em;margin-right:auto}
+.barra .marca small{display:block;font-family:var(--texto);font-size:12px;letter-spacing:.18em;color:var(--destaque)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{background:transparent;border:0;color:#DCE6D8;padding:9px 14px;border-radius:999px;cursor:pointer;font-weight:600}
+.tabs button[aria-current="page"]{background:#fff;color:var(--primario)}
+.tabs .globo{background:var(--acento);color:#fff;border-radius:999px;font-size:12px;padding:1px 7px;margin-left:4px}
+.salir{background:transparent;border:1px solid #FFFFFF55;color:#fff;border-radius:999px;padding:7px 12px;cursor:pointer;font-size:14px}
+main{max-width:1240px;margin:0 auto;padding:22px 20px 60px}
+.cab-titulo{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.cab-titulo h1{font-size:30px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.tarjeta{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--r);padding:18px;min-width:0}
+.tarjeta h2{font-size:18px;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
+.tarjeta h2 span{font-family:var(--texto);color:var(--gris);font-size:15px}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--linea);cursor:pointer}
+.fila:first-of-type{border-top:0}
+.fila b{display:block}
+.fila .sub{font-size:14px;color:var(--gris)}
+.vacio{color:var(--gris);font-size:15px;padding:6px 0}
+.aviso{background:var(--espera);color:var(--espera-tx);border-radius:12px;padding:12px 16px;margin-bottom:16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+/* calendario */
+.calhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.calhead button{width:40px;height:40px;border-radius:50%;border:1px solid var(--linea);background:var(--blanco);cursor:pointer;font-size:18px}
+.calhead b{font-family:var(--display);font-size:20px;color:var(--primario);min-width:190px;text-align:center}
+.calwrap{overflow-x:auto;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--r)}
+table.cal{border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;min-width:100%}
+table.cal th,table.cal td{border-bottom:1px solid var(--linea);text-align:center;padding:0}
+table.cal thead th{font-size:12px;color:var(--gris);padding:6px 0;min-width:34px;font-weight:600}
+table.cal thead th.hoy{color:#fff;background:var(--acento);border-radius:6px}
+table.cal thead th.finde{color:var(--primario)}
+table.cal th.nom{position:sticky;left:0;background:var(--blanco);text-align:left;padding:10px 12px;font-family:var(--display);color:var(--primario);font-size:14px;min-width:150px;z-index:1;border-right:1px solid var(--linea)}
+table.cal td{height:52px;cursor:pointer}
+table.cal td .bloq{height:36px;margin:0 -1px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;overflow:hidden;white-space:nowrap}
+table.cal td:hover{background:#F6F2E7}
+table.cal td .bloq.usada{background:repeating-linear-gradient(135deg,#7D776B 0 7px,#958F82 7px 14px)!important}
+.calhead .hoy-btn{width:auto;border-radius:999px;padding:0 14px;font-size:14px;font-weight:600}
+table.cal td .bloq.cerrado{background:repeating-linear-gradient(45deg,#4A4640 0 6px,#5C5850 6px 12px)!important;color:#fff;font-weight:600}
+table.cal td .bloq.limpieza{background:repeating-linear-gradient(45deg,#E9E2D2 0 6px,#F1F0EB 6px 12px)!important;color:#6B665C;font-size:10px;font-weight:600;border-radius:0 8px 8px 0;margin-right:3px}
+.chip.e-limpieza{background:repeating-linear-gradient(45deg,#E9E2D2 0 6px,#F1F0EB 6px 12px);color:#6B665C}
+.chip.e-cerrado{background:repeating-linear-gradient(45deg,#4A4640 0 6px,#5C5850 6px 12px);color:#fff}
+.chk{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--linea);background:var(--blanco);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+.chk input{width:18px;height:18px;min-height:0;accent-color:var(--primario)}
+.link-btn{background:none;border:0;padding:0;color:var(--acento);text-decoration:underline;cursor:pointer;font:inherit;font-weight:600}
+.chip.e-usada{background:repeating-linear-gradient(135deg,#7D776B 0 6px,#958F82 6px 12px);color:#fff}
+/* reservas */
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filtros button{border:1.5px solid var(--linea);background:var(--blanco);border-radius:999px;padding:7px 14px;cursor:pointer;font-weight:600;font-size:14px}
+.filtros button[aria-pressed="true"]{background:var(--primario);color:#fff;border-color:var(--primario)}
+.res{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:var(--blanco);border:1px solid var(--linea);border-radius:12px;padding:14px 16px;cursor:pointer}
+.res + .res{margin-top:10px}
+.res .cod{font-family:var(--display);color:var(--acento);font-size:15px}
+.res .que b{display:block}
+.res .que span{font-size:14px;color:var(--gris)}
+.res-der{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.pdf-fila{display:inline-flex;align-items:center;gap:4px;background:var(--primario);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;text-decoration:none;transition:transform .15s,background .15s}
+.pdf-fila:hover{background:var(--acento);transform:translateY(-1px)}
+.sin-sena{font-size:12px;color:var(--acento);border:1px dashed var(--acento);border-radius:999px;padding:3px 10px}
+.buscar{border:1.5px solid var(--linea);border-radius:999px;padding:10px 16px;min-width:260px;max-width:100%;background:var(--blanco)}
+/* modal */
+.velo{position:fixed;inset:0;background:#1C1B1999;z-index:20;display:flex;justify-content:flex-end}
+.hoja{background:var(--papel);width:min(620px,100%);height:100%;overflow:auto;padding:22px 22px 60px;display:grid;gap:16px;align-content:start}
+.hoja .cierre{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.hoja .cierre button{border:0;background:var(--blanco);width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;flex:none}
+.hoja h2{font-size:24px}
+.datos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.datos .ancho{grid-column:1/-1}
+.dato{background:var(--blanco);border:1px solid var(--linea);border-radius:10px;padding:10px 12px;min-width:0}
+.dato small{display:block;font-size:12px;color:var(--gris);letter-spacing:.06em;text-transform:uppercase}
+.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.dni{display:flex;gap:10px;flex-wrap:wrap}
+.dni a img{width:120px;height:90px;object-fit:cover;border-radius:8px;border:1px solid var(--linea)}
+.historial{font-size:14px;color:var(--gris);display:grid;gap:4px;margin:0;padding-left:18px}
+.caja-wa{background:var(--blanco);border:1px solid var(--linea);border-radius:12px;padding:14px;display:grid;gap:10px}
+.link{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.link code{background:var(--blanco);border:1px dashed var(--linea);border-radius:8px;padding:8px 10px;font-size:13px;word-break:break-all;flex:1;min-width:0}
+/* nueva reserva: cliente nuevo / ya cargado */
+[hidden]{display:none!important}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{border:1.5px solid var(--linea);background:var(--blanco);border-radius:999px;padding:9px 16px;font-weight:600;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--primario);color:#fff;border-color:var(--primario)}
+.sub-campos{display:contents}.sub-campos[hidden]{display:none}
+.lista-hue{display:grid;gap:6px;max-height:260px;overflow:auto}
+.lista-hue button{text-align:left;background:var(--blanco);border:1px solid var(--linea);border-radius:10px;padding:9px 12px;cursor:pointer;display:grid;gap:2px}
+.lista-hue button:hover{border-color:var(--primario);background:#F6F2E7}
+.lista-hue span,.hue-elegido span,.hue-aviso span{font-size:13px;color:var(--gris)}
+.hue-elegido,.hue-aviso{display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:12px;padding:12px 14px;flex-wrap:wrap}
+.hue-elegido{background:#E7F0E4;border:1px solid #2E7D3E55;color:var(--primario)}
+.hue-aviso{background:var(--espera);color:var(--espera-tx)}
+.hue-elegido b,.hue-aviso b{display:block;color:var(--negro,#1C1B19)}
+/* aviso de guardado */
+.aviso-listo{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;background:var(--primario);color:#fff;border-radius:999px;padding:10px 12px 10px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 8px 24px #0003;font-weight:600;max-width:calc(100% - 32px)}
+.aviso-listo button{background:#fff;color:var(--primario);border:0;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer}
+/* números */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile{background:var(--blanco);border:1px solid var(--linea);border-radius:12px;padding:12px 14px;display:grid;gap:2px}
+.tile small{font-size:13px;color:var(--gris)}
+.tile b{font-family:var(--display);font-size:24px;color:var(--primario);font-variant-numeric:tabular-nums}
+.tile span{font-size:13px;color:var(--gris)}
+.tile.mal b{color:var(--acento)}
+.tiles.chicos{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}.tiles.chicos .tile b{font-size:20px}
+.barra-h{display:grid;grid-template-columns:150px 1fr 90px;gap:10px;align-items:center;padding:6px 0;font-size:14px}
+.barra-h b{text-align:right;font-variant-numeric:tabular-nums}
+.pista{height:12px;background:#EFEADF;border-radius:6px;overflow:hidden}
+.pista i{display:block;height:100%;background:#2C6E8F;border-radius:6px}.pista i.g{background:#2F8588}
+.tabla{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.tabla th{text-align:left;color:var(--gris);font-weight:600;border-bottom:1px solid var(--linea);padding:6px 4px}
+.tabla td{border-bottom:1px solid var(--linea);padding:7px 4px}
+.tabla td:not(:first-child),.tabla th:not(:first-child){text-align:right}
+svg.g12{width:100%;height:auto;display:block}
+svg.g12 .guia{stroke:#EAE4D6;stroke-width:1}svg.g12 .base{stroke:#CFC7B5;stroke-width:1}
+svg.g12 .eje{font-size:11px;fill:#8A8478}svg.g12 .mes{font-size:12px;fill:#6B665C}
+svg.g12 g{cursor:pointer}svg.g12 g:hover rect{fill:#F1F0EB}svg.g12 g.sel .mes{fill:#1F3B57;font-weight:700}
+.leyenda{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--gris);margin-top:6px;align-items:center}
+.leyenda i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+details.nota{margin-top:8px}details.nota summary{cursor:pointer}
+.neg{color:var(--acento)}.pos{color:#2C6E8F}
+.cuenta-res{display:flex;flex-wrap:wrap;gap:8px 18px;background:var(--blanco);border:1px solid var(--linea);border-radius:10px;padding:10px 14px}
+.cuenta-res b{color:var(--acento)}
+@media (max-width:640px){.barra-h{grid-template-columns:110px 1fr 80px}}
+@media (max-width:640px){.datos{grid-template-columns:1fr}.res{grid-template-columns:1fr}.res-der{justify-content:flex-start}.tabs{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.cab-titulo h1{font-size:24px}}
+</style>
+</head>
+<body>
+<div id="app"><div class="login"><p class="nota">Cargando…</p></div></div>
+<div id="modal"></div>
+
+<script src="/js/panel.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>

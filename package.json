@@ -1,0 +1,14 @@
+{
+  "name": "cabanas-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cabañas: web pública de reservas y panel de gestión (copia con datos de ejemplo)",
+  "scripts": {
+    "local": "node servidor-local.js",
+    "test": "node scripts/prueba-completa.js",
+    "demo:generar": "node scripts/generar-demo.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

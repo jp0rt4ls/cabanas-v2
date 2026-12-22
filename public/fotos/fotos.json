@@ -1,0 +1,110 @@
+[
+ {
+  "cabana": 0,
+  "archivo": "fotos/predio/01.jpg",
+  "chica": "fotos/predio/01-s.jpg",
+  "texto": "La pileta"
+ },
+ {
+  "cabana": 0,
+  "archivo": "fotos/predio/02.jpg",
+  "chica": "fotos/predio/02-s.jpg",
+  "texto": "El parque y las cabañas"
+ },
+ {
+  "cabana": 0,
+  "archivo": "fotos/predio/03.jpg",
+  "chica": "fotos/predio/03-s.jpg",
+  "texto": "Atardecer en el complejo"
+ },
+ {
+  "cabana": 1,
+  "archivo": "fotos/c1/01.jpg",
+  "chica": "fotos/c1/01-s.jpg",
+  "texto": "Por fuera"
+ },
+ {
+  "cabana": 1,
+  "archivo": "fotos/c1/02.jpg",
+  "chica": "fotos/c1/02-s.jpg",
+  "texto": "El living"
+ },
+ {
+  "cabana": 1,
+  "archivo": "fotos/c1/03.jpg",
+  "chica": "fotos/c1/03-s.jpg",
+  "texto": "La habitación"
+ },
+ {
+  "cabana": 1,
+  "archivo": "fotos/c1/04.jpg",
+  "chica": "fotos/c1/04-s.jpg",
+  "texto": "La cocina"
+ },
+ {
+  "cabana": 1,
+  "archivo": "fotos/c1/05.jpg",
+  "chica": "fotos/c1/05-s.jpg",
+  "texto": "El baño"
+ },
+ {
+  "cabana": 2,
+  "archivo": "fotos/c2/01.jpg",
+  "chica": "fotos/c2/01-s.jpg",
+  "texto": "Por fuera"
+ },
+ {
+  "cabana": 2,
+  "archivo": "fotos/c2/02.jpg",
+  "chica": "fotos/c2/02-s.jpg",
+  "texto": "El living"
+ },
+ {
+  "cabana": 2,
+  "archivo": "fotos/c2/03.jpg",
+  "chica": "fotos/c2/03-s.jpg",
+  "texto": "La habitación"
+ },
+ {
+  "cabana": 2,
+  "archivo": "fotos/c2/04.jpg",
+  "chica": "fotos/c2/04-s.jpg",
+  "texto": "La cocina"
+ },
+ {
+  "cabana": 2,
+  "archivo": "fotos/c2/05.jpg",
+  "chica": "fotos/c2/05-s.jpg",
+  "texto": "El baño"
+ },
+ {
+  "cabana": 3,
+  "archivo": "fotos/c3/01.jpg",
+  "chica": "fotos/c3/01-s.jpg",
+  "texto": "Por fuera"
+ },
+ {
+  "cabana": 3,
+  "archivo": "fotos/c3/02.jpg",
+  "chica": "fotos/c3/02-s.jpg",
+  "texto": "El living"
+ },
+ {
+  "cabana": 3,
+  "archivo": "fotos/c3/03.jpg",
+  "chica": "fotos/c3/03-s.jpg",
+  "texto": "La habitación"
+ },
+ {
+  "cabana": 3,
+  "archivo": "fotos/c3/04.jpg",
+  "chica": "fotos/c3/04-s.jpg",
+  "texto": "La cocina"
+ },
+ {
+  "cabana": 3,
+  "archivo": "fotos/c3/05.jpg",
+  "chica": "fotos/c3/05-s.jpg",
+  "texto": "El baño"
+ }
+]

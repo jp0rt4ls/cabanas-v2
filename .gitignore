@@ -1,0 +1,9 @@
+node_modules/
+datos/
+.env
+.env.*
+.vercel/
+*.log
+_fotos-originales/
+*.zip
+!.env.example

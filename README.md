@@ -60,7 +60,7 @@ Todo lo que se ve en el repo y en la demo es inventado:
 
 - **Nombres:** el complejo ("Cabañas Ejemplo"), la ciudad ("Villa Ejemplo"), las cabañas, los huéspedes, los teléfonos y los mails.
 - **Precios:** son inventados.
-- **La temporada:** 41 reservas en todos los estados, cobros y gastos (`demo/datos-demo.json`).
+- **La temporada:** 43 reservas en todos los estados, cobros y gastos (`demo/datos-demo.json`).
   - La genera `npm run demo:generar`.
   - Las fechas son relativas a hoy, así que la demo siempre se ve en temporada.
 - **Fotos:** son ilustraciones dibujadas para esta copia, no fotos del lugar.
